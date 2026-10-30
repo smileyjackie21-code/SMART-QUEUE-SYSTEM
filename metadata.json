@@ -1,0 +1,6 @@
+{
+  "name": "SmartQueue System",
+  "description": "High-throughput virtual line management with precision predictive wait times, dynamic multi-counter routing, and real-time customer turn tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
